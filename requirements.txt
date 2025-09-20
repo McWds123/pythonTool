@@ -1,0 +1,29 @@
+
+# 项目依赖项 | Project Dependencies
+
+以下是本项目所需的Python工具库及其最低版本要求
+The following are the required Python libraries and their minimum version requirements for this project:
+
+## 核心功能依赖 | Core Dependencies
+- 文本颜色支持：colorama>=0.4.4 | Text color support: colorama>=0.4.4
+- 2D游戏开发：pygame>=2.0.0 | 2D game development: pygame>=2.0.0
+- 图像处理支持：Pillow>=8.0.0 | Image processing support: Pillow>=8.0.0
+- 谷歌翻译API支持：googletrans==4.0.0-rc1 | Google Translate API support: googletrans==4.0.0-rc1
+
+## 安装方法 | Installation
+使用pip安装所有依赖：pip install colorama pygame Pillow googletrans==4.0.0-rc1
+Install all dependencies with pip: pip install colorama pygame Pillow googletrans==4.0.0-rc1
+
+## 故障排除 | Troubleshooting
+如果安装失败，请尝试分别安装每个库：
+If installation fails, try installing each library separately:
+- pip install colorama>=0.4.4
+- pip install pygame>=2.0.0
+- pip install Pillow>=8.0.0
+- pip install googletrans==4.0.0-rc1
+
+如果问题仍然存在，建议：
+If problems persist, we recommend:
+1. 检查网络连接 | Check network connection
+2. 更新pip：`pip install --upgrade pip` | Update pip: `pip install --upgrade pip`
+3. 确保使用的是Python 3.6或更高版本 | Ensure you're using Python 3.8.5 or higher
